@@ -13,7 +13,7 @@ Player #|Shift Left|Shift Right|Soft Drop|Hard Drop|Rotate Left|Rotate Right|Hol
 ---|---|---|---|---|---|---|---
 1|A|D|S|W|Q|E|R
 2|J|L|K|I|U|O|P
-3|Delete|Page Down|End|Home|Insert|Page Up|Break
+3|Delete|Page Down|End|Home|Insert|Page Up|Pause/Break
 4|Numpad 4|Numpad 6|Numpad 5|Numpad 8|Numpad 7|Numpad 9|Numpad +
 5|V|N|B|G|F|H|Y
 6|Left Arrow|Right Arrow|Down Arrow|Up Arrow|Numpad 1|Numpad 2|Numpad 0
